@@ -1,0 +1,56 @@
+{
+  "dataset_splits": {
+    "train_speakers": [
+      "SPK_00",
+      "SPK_01",
+      "SPK_02",
+      "SPK_03",
+      "SPK_04",
+      "SPK_05",
+      "SPK_06",
+      "SPK_07",
+      "SPK_08",
+      "SPK_09",
+      "SPK_10",
+      "SPK_11",
+      "SPK_12",
+      "SPK_13"
+    ],
+    "val_speakers": [
+      "SPK_14",
+      "SPK_15",
+      "SPK_16",
+      "SPK_17",
+      "SPK_18"
+    ],
+    "test_speakers": [
+      "SPK_19",
+      "SPK_20",
+      "SPK_21",
+      "SPK_22",
+      "SPK_23"
+    ],
+    "train_windows": 392,
+    "val_windows": 120,
+    "test_windows": 140
+  },
+  "baseline_cnn_test": {
+    "eer": 0.0071,
+    "roc_auc": 0.9994,
+    "brier_raw": 0.0177,
+    "brier_calibrated": 0.0182,
+    "accuracy": 0.9786,
+    "eer_threshold": 0.9564,
+    "temperature": 0.7254
+  },
+  "primary_ast_test": {
+    "eer": 0.0143,
+    "roc_auc": 0.9971,
+    "brier_raw": 0.0283,
+    "brier_calibrated": 0.0265,
+    "accuracy": 0.9714,
+    "eer_threshold": 0.8932,
+    "temperature": 2.1869
+  },
+  "training_seconds": 566.45
+}

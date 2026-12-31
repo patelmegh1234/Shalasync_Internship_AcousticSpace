@@ -1,0 +1,17 @@
+[project]
+name = "acousticspace-backend"
+version = "1.0.0"
+description = "AcousticSpace: Audio Deepfake Detection via Room Impulse Response & Spectral Physics"
+requires-python = ">=3.11"
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "S", "UP"]
+ignore = ["S101", "B008", "B905"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
