@@ -1,0 +1,15 @@
+{
+  "about": "Audio deepfake forensics via Room Impulse Response (RIR) physics, Audio Spectrogram Transformer (AST), ONNX CPU inference, and Wavesurfer.js UI.",
+  "topics": [
+    "audio-deepfake-detection",
+    "room-impulse-response",
+    "audio-spectrogram-transformer",
+    "onnx-runtime",
+    "fastapi",
+    "pytorch",
+    "librosa",
+    "wavesurfer-js",
+    "speech-forensics",
+    "mlops"
+  ]
+}

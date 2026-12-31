@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/types.ts","./src/components/spectrogramcanvas.tsx","./src/components/waveforminspector.tsx","./src/utils/demofallback.ts","./src/utils/magicbytes.ts"],"version":"5.9.3"}
